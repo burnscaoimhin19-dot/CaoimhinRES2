@@ -1,0 +1,214 @@
+[
+ {
+  "pos": "01",
+  "name": "Back view, rack (D8289306)",
+  "src": "src/back_D8289306.jpg",
+  "crop": [
+   0,
+   60,
+   1512,
+   1950
+  ],
+  "ev": 0.12,
+  "wb": [
+   0.98,
+   1.0,
+   1.03
+  ],
+  "focus": [
+   0.47,
+   0.32,
+   0.3
+  ],
+  "lift": 0.12
+ },
+ {
+  "pos": "02",
+  "name": "BELFAST skyline ink, back print detail (IMG_0396)",
+  "src": "src/IMG_0396.jpg",
+  "crop": [
+   690,
+   1290,
+   1300,
+   2052
+  ],
+  "ev": -0.05,
+  "wb": [
+   0.96,
+   0.99,
+   1.04
+  ],
+  "focus": [
+   0.5,
+   0.45,
+   0.45
+  ],
+  "lift": 0.06,
+  "clarity": 0.45
+ },
+ {
+  "pos": "03",
+  "name": "Front torso, cable (F14220B9)",
+  "src": "src/front_F14220B9.jpg",
+  "crop": [
+   330,
+   0,
+   1290,
+   1200
+  ],
+  "ev": 0.08,
+  "wb": [
+   0.98,
+   1.0,
+   1.03
+  ],
+  "focus": [
+   0.52,
+   0.26,
+   0.3
+  ],
+  "lift": 0.12
+ },
+ {
+  "pos": "04",
+  "name": "Mirror portrait, flipped to true orientation (IMG_0480)",
+  "src": "src/IMG_0480.jpg",
+  "crop": [
+   380,
+   661,
+   1912,
+   2576
+  ],
+  "flip": true,
+  "ev": -0.05,
+  "wb": [
+   0.97,
+   1.0,
+   1.02
+  ],
+  "focus": [
+   0.5,
+   0.5,
+   0.28
+  ],
+  "lift": 0.1,
+  "knee": 0.6
+ },
+ {
+  "pos": "05",
+  "name": "HERO: front, cable crossover (AF6F6A19)",
+  "src": "src/hero_AF6F6A19.jpg",
+  "crop": [
+   150,
+   0,
+   1362,
+   1515
+  ],
+  "ev": 0.24,
+  "wb": [
+   0.98,
+   1.0,
+   1.03
+  ],
+  "focus": [
+   0.5,
+   0.3,
+   0.32
+  ],
+  "lift": 0.16,
+  "knee": 0.6
+ },
+ {
+  "pos": "06",
+  "name": "Back view, head turned (109ACFA3)",
+  "src": "src/back_109ACFA3.jpg",
+  "crop": [
+   0,
+   40,
+   1512,
+   1930
+  ],
+  "ev": 0.12,
+  "wb": [
+   0.98,
+   1.0,
+   1.03
+  ],
+  "focus": [
+   0.47,
+   0.3,
+   0.3
+  ],
+  "lift": 0.12
+ },
+ {
+  "pos": "07",
+  "name": "Front chest print on cotton (IMG_0397)",
+  "src": "src/IMG_0397.jpg",
+  "crop": [
+   680,
+   1190,
+   1200,
+   1840
+  ],
+  "ev": -0.05,
+  "wb": [
+   0.96,
+   0.99,
+   1.04
+  ],
+  "focus": [
+   0.5,
+   0.25,
+   0.35
+  ],
+  "lift": 0.06,
+  "clarity": 0.45
+ },
+ {
+  "pos": "08",
+  "name": "Back flat lay on gym floor (IMG_0487)",
+  "src": "src/IMG_0487.jpg",
+  "crop": [
+   0,
+   63,
+   1512,
+   1953
+  ],
+  "ev": -0.32,
+  "wb": [
+   0.97,
+   1.0,
+   1.03
+  ],
+  "focus": [
+   0.47,
+   0.42,
+   0.38
+  ],
+  "lift": 0.08
+ },
+ {
+  "pos": "09",
+  "name": "Wide, standing in the rack (53A5E638)",
+  "src": "src/front_53A5E638.jpg",
+  "crop": [
+   0,
+   63,
+   1512,
+   1953
+  ],
+  "ev": 0.1,
+  "wb": [
+   0.98,
+   1.0,
+   1.03
+  ],
+  "focus": [
+   0.55,
+   0.35,
+   0.3
+  ],
+  "lift": 0.1
+ }
+]
