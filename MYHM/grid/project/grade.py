@@ -65,9 +65,9 @@ if __name__=='__main__':
     out='out' if f=='edits.json' else 'out2'; os.makedirs(out,exist_ok=True)
     for i,e in enumerate(E):
         if only and e['pos'] not in only: continue
-        grade(e,i).save(f"{out}/{e['pos']}.jpg",quality=95,subsampling=0); print('done',e['pos'],e['name'])
-    tiles=[Image.open(f"{out}/{e['pos']}.jpg") for e in E]
-    if len(tiles)==9 and f=='edits.json':
+        grade(e,e.get('seed',i)).save(f"{out}/{e['pos']}.jpg",quality=95,subsampling=0); print('done',e['pos'],e['name'])
+    if f=='edits.json' and not only:
+        tiles=[Image.open(f"{out}/{e['pos']}.jpg") for e in E]
         gap=6; tw,th=360,450; G=Image.new('RGB',(tw*3+gap*2,th*3+gap*2),(255,255,255))
         for i,t in enumerate(sorted(zip([e['pos'] for e in E],tiles))):
             G.paste(t[1].resize((tw,th),Image.LANCZOS),((i%3)*(tw+gap),(i//3)*(th+gap)))
