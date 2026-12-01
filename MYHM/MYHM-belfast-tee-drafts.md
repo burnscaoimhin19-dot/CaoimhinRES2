@@ -219,3 +219,54 @@ Edit to 15–20s and add burned-in captions for all speech. Keep captions above 
 | Tue 8 | Reel: Episode 1 (if filmed) or the daylight front shot | Episode 1 or the new phone photo | Their answer to Q1 | Behind-the-scenes clip from the shoot |
 
 Once all three posts are live, pin them in the order 3, 2, 1, so "How to get yours" sits first on the grid.
+
+---
+
+## 5. Reviews
+
+**Starting point:** the Belfast Tee hasn't launched, so there are no customer reviews yet. Nothing below contains an invented quote, star rating or review count, and nothing should go live until real reviews exist. UK law (the Digital Markets, Competition and Consumers Act 2024) bans fake reviews and bans hiding that a review was incentivised. Irish law (the Consumer Rights Act 2022) requires a seller who shows reviews to say whether and how it checks they come from real buyers. Check both against your own position before launch.
+
+### 5a. Set up reviews in Shopify (before launch)
+- **App:** Judge.me (its free plan covers star ratings, review widgets and automatic review-request emails). Shopify's own Product Reviews app has been discontinued.
+- **Where:** in the Shopify admin, go to Apps and install Judge.me. Then open Theme > Customise > the product template and add two Judge.me blocks: the **star rating** under the product title, and the **review widget** under the description.
+- **Settings:**
+  - Send the review request **10 days after fulfilment**. That allows 2–5 days' production, then delivery, then a few wears.
+  - Turn on **photo reviews**.
+  - Turn on the **"Verified buyer"** badge.
+  - Set the widget to **hide when there are 0 reviews**, so the product page never shows an empty "No reviews yet".
+  - Add custom questions so reviews answer the fit question: **Height**, **Size bought**, **How did it fit?** (Runs small / True to size / Runs large).
+- **Trust line** under the widget (needed to meet the Irish rule):
+  > Reviews come from verified MYHM customers after their order is delivered. We publish every review, good or bad, unless it contains abuse or personal details.
+
+### 5b. Review-request email (Judge.me > Emails > Review request)
+**Subject:** How's the Belfast Tee fitting?
+> Hiya {{ first_name }},
+>
+> Your Belfast Tee should have had a few wears by now. How's it fitting?
+>
+> Your height and the size you went for helps the next person pick theirs. Since we print every tee to order, we can't swap sizes, so honest fit notes really matter.
+>
+> A photo is a bonus, not a must.
+>
+> [Leave a review →]
+>
+> Thanks for backing the first drop.
+> MYHM — Belfast
+
+Don't offer a discount for leaving a review. If you ever do, every incentivised review has to be clearly labelled as such.
+
+### 5c. Early feedback (allowed before launch, if labelled)
+If you give tees to the people in the shoot or to "What are you working on?" guests, you can ask for honest feedback. It can't appear as a customer review, and it must be disclosed:
+- On Instagram: tag them and label the post **"Gifted"** or use the paid-partnership label.
+- On the site: show it as a quote with their name and **"(gifted tee)"**, never in the star-rated review widget.
+
+### 5d. Turning real reviews into content (after launch)
+Use these once at least 5 genuine reviews exist, and get each reviewer's permission before naming them.
+
+| Format | Build | Notes |
+|---|---|---|
+| **Fit notes carousel** (1080 × 1350) | One slide per review: the buyer's height, size and fit answer set large, a short quote underneath, and their photo if they gave permission | This answers "will it fit me?" better than a model shot does. Quote them word for word, with no editing beyond trimming. |
+| **Story highlight "Reviews"** | Screenshots of the Judge.me reviews with surnames removed | Pin it next to the size-guide highlight. |
+| **Pin 2 update** | Add a final slide with an average rating, once there are enough reviews for it to mean something | Show the real number and the count, e.g. "4.8 from 23 reviews". |
+
+**Still needed from you:** confirm which review app you want to use (if not Judge.me), and whether any tees will be gifted before launch.
