@@ -227,7 +227,7 @@ Once all three posts are live, pin them in the order 3, 2, 1, so "How to get you
 **Starting point:** the Belfast Tee hasn't launched, so there are no customer reviews yet. Nothing below contains an invented quote, star rating or review count, and nothing should go live until real reviews exist. UK law (the Digital Markets, Competition and Consumers Act 2024) bans fake reviews and bans hiding that a review was incentivised. Irish law (the Consumer Rights Act 2022) requires a seller who shows reviews to say whether and how it checks they come from real buyers. Check both against your own position before launch.
 
 ### 5a. Set up reviews in Shopify (before launch)
-- **App:** Judge.me (its free plan covers star ratings, review widgets and automatic review-request emails). Shopify's own Product Reviews app has been discontinued.
+- **App:** Judge.me (**confirmed**). Its free plan covers star ratings, review widgets and automatic review-request emails.
 - **Where:** in the Shopify admin, go to Apps and install Judge.me. Then open Theme > Customise > the product template and add two Judge.me blocks: the **star rating** under the product title, and the **review widget** under the description.
 - **Settings:**
   - Send the review request **10 days after fulfilment**. That allows 2–5 days' production, then delivery, then a few wears.
@@ -255,10 +255,10 @@ Once all three posts are live, pin them in the order 3, 2, 1, so "How to get you
 
 Don't offer a discount for leaving a review. If you ever do, every incentivised review has to be clearly labelled as such.
 
-### 5c. Early feedback (allowed before launch, if labelled)
-If you give tees to the people in the shoot or to "What are you working on?" guests, you can ask for honest feedback. It can't appear as a customer review, and it must be disclosed:
-- On Instagram: tag them and label the post **"Gifted"** or use the paid-partnership label.
-- On the site: show it as a quote with their name and **"(gifted tee)"**, never in the star-rated review widget.
+### 5c. No gifted tees before launch (confirmed)
+No tees are being given away before launch, so every review will come from a paying customer and none need an "incentivised" or "gifted" label.
+
+For "What are you working on?" guests: **lend** them the tee for filming and get it back afterwards. If a guest keeps the tee, it counts as a gift. Their post would then need a "Gifted" label, and nothing they say can be used as a review.
 
 ### 5d. Turning real reviews into content (after launch)
 Use these once at least 5 genuine reviews exist, and get each reviewer's permission before naming them.
@@ -269,4 +269,3 @@ Use these once at least 5 genuine reviews exist, and get each reviewer's permiss
 | **Story highlight "Reviews"** | Screenshots of the Judge.me reviews with surnames removed | Pin it next to the size-guide highlight. |
 | **Pin 2 update** | Add a final slide with an average rating, once there are enough reviews for it to mean something | Show the real number and the count, e.g. "4.8 from 23 reviews". |
 
-**Still needed from you:** confirm which review app you want to use (if not Judge.me), and whether any tees will be gifted before launch.
