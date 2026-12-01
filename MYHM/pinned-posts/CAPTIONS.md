@@ -1,5 +1,7 @@
 # MYHM pinned posts: captions
 
+**Design (v2, premium):** an editorial serif with small tracked labels, wide margins and framed photos. Photos are graded so the gym yellow is muted and the blue print stays true.
+
 All slides are 1080 × 1350 JPGs. Upload each post's slides in number order.
 **Pin order on the profile:** pin 3 first, then 2, then 1, so "How to get yours" sits top-left on the grid.
 
