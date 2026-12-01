@@ -29,7 +29,7 @@ def grade(e, seed):
     skin=band(h,22,16)*np.clip((s-0.12)/0.1,0,1)*np.clip((0.62-s)/0.1,0,1)*np.clip((v-0.18)/0.1,0,1)
     yel=band(h,55,24); grn=band(h,110,50); red=band(h,350,26)*np.clip((s-0.32)/0.15,0,1)
     org=band(h,24,14)*np.clip((s-0.6)/0.1,0,1); blu=band(h,226,30)
-    s=s*(1-0.78*yel)*(1-0.7*grn)*(1-0.72*red)*(1-0.2*org)
+    s=s*(1-0.78*yel)*(1-0.7*grn)*(1-e.get('red',0.86)*red)*(1-0.2*org)
     v=v*(1-0.16*yel)
     s=np.where(blu>0,s*(1-0.18*blu),s)*np.where(skin>0,1-0.12*skin,0.86+0.14*blu)
     a=hsv2rgb(h,np.clip(s,0,1),np.clip(v,0,1))
@@ -59,13 +59,15 @@ def grade(e, seed):
 
 if __name__=='__main__':
     import sys,os
-    E=json.load(open('edits.json')); only=sys.argv[1:]
-    os.makedirs('out',exist_ok=True)
+    args=sys.argv[1:]; f='edits.json'
+    if args and args[0].endswith('.json'): f=args.pop(0)
+    E=json.load(open(f)); only=args
+    out='out' if f=='edits.json' else 'out2'; os.makedirs(out,exist_ok=True)
     for i,e in enumerate(E):
         if only and e['pos'] not in only: continue
-        grade(e,i).save(f"out/{e['pos']}.jpg",quality=95,subsampling=0); print('done',e['pos'],e['name'])
-    tiles=[Image.open(f"out/{e['pos']}.jpg") for e in E]
-    if len(tiles)==9:
+        grade(e,i).save(f"{out}/{e['pos']}.jpg",quality=95,subsampling=0); print('done',e['pos'],e['name'])
+    tiles=[Image.open(f"{out}/{e['pos']}.jpg") for e in E]
+    if len(tiles)==9 and f=='edits.json':
         gap=6; tw,th=360,450; G=Image.new('RGB',(tw*3+gap*2,th*3+gap*2),(255,255,255))
         for i,t in enumerate(sorted(zip([e['pos'] for e in E],tiles))):
             G.paste(t[1].resize((tw,th),Image.LANCZOS),((i%3)*(tw+gap),(i//3)*(th+gap)))
